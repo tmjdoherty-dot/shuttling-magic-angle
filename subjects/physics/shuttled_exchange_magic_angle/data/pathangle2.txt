@@ -1,0 +1,4 @@
+lc=30 L=1200: best 70.0 deg ratio 0.499; at Q 0.497
+lc=30 L=10000: best 70.0 deg ratio 0.135; at Q 0.145
+lc=100 L=1200: best 75.0 deg ratio 0.859; at Q 0.917
+lc=100 L=10000: best 71.3 deg ratio 0.212; at Q 0.212

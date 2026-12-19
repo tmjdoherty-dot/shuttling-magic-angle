@@ -63,3 +63,74 @@ Newest at the bottom. At most 5 lines per entry. Label: new / known but neat / n
 - code/calibrate.py saved-slope example, definite and deficient-rank controls passed. Known but neat inversion. Gate profiles and frequency sensitivity in findings/5_calibration.md.
 - Provisional extensions 4–7 recorded. No new outside papers accessed. Only catalog and local literature context available under workspace boundary. Previous all-wavelength and asymptotic claims narrowed in items 1–3 and knowledge.md.
 - Final saved-data checks (seconds), code/verify.py and calibrate.py. All 337 stage records accounted for, two spin exclusions. Mass, occupation, power fractions, angle calibration, pitch signs, tuning and sampled optima passed.
+
+## 2026-12-19, third pass
+- check.py simultaneous sixth moment / feedback for drifting quiet point both MIXED own, NOT_TOUCHED papers. Specific mechanisms to be checked.
+- check.py finite-time three-dot rotations NOT_TOUCHED both. Electrode double null TOUCHED own, NOT_TOUCHED papers. Electrode implementation as control and extension.
+- Plan. Fixed-orbital CI with two independent transverse controls. Test for separate signs of sixth moment on fourth-zero curve. Follow with gate potential control, closed loop and logical propagators.
+- Timing file reviewed, Modal profile confirmed. Local record queries and saved-data summaries seconds. Modal pilots estimated 45 s, check by 60 s or completion. Double precision for cancellations, CPU for small matrices.
+- Modal thirdpilot estimated 60 s. Check 60 s or completion. Double precision.
+- thirdpilot, 2.74 s worker. Gaussian-tapered sixth perturbation nearly collinear with quartic at N=40. Newton step exited search box. Noise. Taper only outside core in third2.
+- Modal third2 estimated 110 s. Check 55 s or completion. Double precision.
+- Modal pulse0 estimated 60 s. Check 60 s or completion. Double precision.
+- third2 16/16, 3.5–29.4 s workers. Sixth bracket at fixed q=m=0 in every truncation, depth and benefit at 30 nm varied. New candidate. Compare finite-wave zeros.
+- check.py tapered sixth sign reversal at N=72 NOT_TOUCHED both.
+- pulse0 failed Cholesky. Tiny parity leakage in off-diagonal covariance was made antisymmetric without removing even residual. Project onto exact mirror parity before constructing Toeplitz blocks. check.py single sinusoid servo and three Laguerre zeros NOT_TOUCHED both.
+- Modal pulse0 estimated 60 s. Check 60 s or completion. Double precision.
+- pulse0 retry saved, 3.56 s, local print exception fixed. At 300 nm, 30 nm disorder, Q direction worse than axial for a pi gate. Test longer distances.
+- Modal pulse1 estimated 80 s. Check 40 s or completion. Double precision.
+- Modal metal1 estimated 85 s. Check 42.5 s or completion. Double precision.
+- pulse1 12/12. At 30 nm with temporal noise, mean pi-gate infidelity relative to axial = 1.19 at 300 nm and 0.502 at 1200 nm, back to 1.54 with 11π at 1200 nm. New candidate. Add smooth speed and repeat at fine sampling.
+- Modal pulse2 estimated 75 s. Check 37.5 s or completion. Double precision.
+- metal1 18/18. All symmetric gap-interpolated Laplace potentials gave simultaneous zeros after tuning. Known in part. Test fixed voltages with geometry errors. Field rms in metal1 records stores mean square.
+- pulse2 16/16, 4–5 s. Ramp erased direct gate gain, relative infidelity 1.01 vs 0.49 for constant speed, 30 nm disorder, 1200 nm path. New candidate.
+- Modal lock0 estimated 60 s. Check 60 s or completion. Double precision.
+- check.py reversal with extra turns and smooth ramps NOT_TOUCHED both. Geometry stability MIXED own, NOT_TOUCHED papers.
+- lock0 6.85 s. Updated orbitals with fixed biases shift ideal tilt 0.00027°. Aliases of the segmented sinusoidal probe move it another 0.008°. New candidate. Test nominal offset subtraction.
+- Modal lock1 estimated 80 s. Check 40 s or completion. Double precision.
+- Modal nodes estimated 100 s. Check 50 s or completion. Double precision.
+- lock1 26/26, 6–7 s. Gain sweeps yield smooth shifts. 1 nm extra depth moved J by ~80%. Probe discretization offset 0.008° and 0.065° at nominal 30 nm. Next apply lookup signals in drift test.
+- Modal servo estimated 60 s. Check 60 s or completion. Double precision.
+- nodes 6/6. Gaussian Laguerre roots v zero moments 1.4–4.8% at 30 nm. One 100 nm ratio was 22.49, Newton failed, total charge roundoff comparable to signal. Retest using sin² identity and enforce zero mass.
+- check.py depth perturbation at pitch 15 and probe alias compensation NOT_TOUCHED both. servo 12/12, 0.16–0.30 s. 100 nm probes with 2 kHz noise worse than open loop. New candidate.
+- Modal nodes2 estimated 110 s. Check 55 s or completion. Double precision.
+- Modal metal2 estimated 110 s. Check 55 s or completion. Double precision.
+- nodes2 6/6, 14–49 s. sin² identity removed the 22.49 outlier. Laguerre-node residual / moment-tuned 0.014–0.048 for all (case, ℓ), stable across 60–72 orbitals. New candidate. findings/9.
+- metal2 16/16, 5–30 s. All 12 oxide designs triple-tuned. Pitch 20 third control ill-conditioned (sixth moment ~0 at double point). Fixed voltages + unmodeled 4/8 nm oxide: J ×10–15, angle −4 to −6°, m4 −0.2/−0.5. New candidate. findings/11.
+- crossover.py (local, 47 s): stripe share of quasistatic variance at Q angle 0.5–12% for 1.2 µm. Asymptotic ratios reached only at 0.1–1 mm. Reproduces pulse1 ratios. pathangle2 (local, ~10 min): finite-path best angle 0.859 vs 0.917 (100 nm, 1.2 µm). New candidate, narrows items 3 and 6. findings/8.
+- check.py gate-level limit / Laguerre nodes / dielectric sensitivity each NOT_TOUCHED both.
+- findings 8–11 written, overview updated. servo/lock written as findings/10.
+
+## 2026-12-19, pass four
+- check.py tapered dwell, Gaussian norm ratio, fixed electrode retuning and differential exchange sensing each NOT_TOUCHED both. Local saved-data checks and record calls estimated seconds each.
+- Modal oxpilot estimated 55 s. Double precision for cancellations. Check 60 s or completion.
+- oxpilot 28.7 s CPU. Fourth frozen root accurate but rebuilt m6 still -8e-5. Extend to six rebuilds.
+- Modal oxrestore estimated 150 s. Double precision for cancellations. Check 75 s or completion.
+- Modal edgepilot estimated 55 s. Double precision for cancellations. Check 60 s or completion.
+- Modal edge estimated 80 s. Double precision for cancellations. Check 40 s or completion.
+- oxrestore 12/12. At halfway 48 and 60 orbital results arriving, final 22–65 s CPU. 60/72 recovered low stripe residuals but J remained 5.93–9.32 µeV. 48 orbital iteration cycled at 4 nm. Test central strip control.
+- edgepilot 4.37 s. Positive taper with 4× peak speed cut modeled error to 0.38 at 1200 nm, 30 nm. edge 24/24 fine mesh and counterexamples, checked in flight and at completion. Finite ramps limit gain.
+- Modal barpilot estimated 85 s. Double precision for cancellations. Check 42.5 s or completion.
+- barpilot 28 s CPU. 9.24 mV equivalent restored J. Start closer to solution.
+- Modal barfull estimated 140 s. Double precision for cancellations. Check 70 s or completion.
+- Modal gainpilot estimated 55 s. Double precision for cancellations. Check 60 s or completion.
+- gainpilot 13.44 s CPU. Bias 0.0042 degrees at 200 microvolts. Check both geometries and orbital counts.
+- Modal gainfull estimated 90 s. Double precision for cancellations. Check 45 s or completion.
+- barfull, checked in flight. All eight converged to J = 0.66 with m6 below 0.00004. 28�62 s CPU. gainfull slopes and bias sane in flight.
+- Modal holdpilot estimated 55 s. Double precision for cancellations. Check 60 s or completion.
+- holdpilot 6.46 s. Reproduced 30 nm residual, 60 nm yields 91� worse under incorrect length. Test other bases.
+- Modal holdfull estimated 65 s. Double precision for cancellations. Check 32.5 s or completion.
+- Modal shotpilot estimated 55 s. Double precision for cancellations. Check 60 s or completion.
+- gainfull 12/12. 9�42 s. holdfull 6/6. Mismatch confirmed. shotpilot 1.5 s, weak probe failed tracking.
+- Modal shotfull estimated 55 s. Double precision for cancellations. Check 60 s or completion.
+- shotfull 20/20. Prediction with 200 µV and interleaved dual phase, 6000 shots, 0.0372 degrees. Scramble fails. Drift within a batch untested.
+- check.py tapered finite gates, Gaussian-damped tenth moment, three-node mismatch, center strip and amplified probe each NOT_TOUCHED both.
+- Hypothesis: harmonic width broadens effective Gaussian length. Test shifted nodes at 32.74 nm for 30 nm disorder. Existing nodes and hold timings used.
+- Modal shift estimated 100 s. Double precision for cancellations. Check 50 s or completion.
+- shift 6/6 completed, checked at halfway. Predicted 32.743 nm input lowered 30 nm residual 29–35% in all cases. check.py width correction NOT_TOUCHED both.
+- Saved-data pass4_report.py. Gaussian-damped reconstruction gave 0.494% median error at 30 nm, shuffled 96.6%. Old 1.3–540 range incorrect.
+- Hamonic et al. Fig. 3c specifies stretched exponent 1.3 and 419 ns, text 423 ns. Test caption model alongside Gaussian, added within-update jitter.
+- Modal envelope estimated 55 s. Double precision for cancellations. Check 60 s or completion.
+- envelope 20/20. At 6000 shots with the published Fig. 3c decay model, 200 µV gave 0.0398°, extra 1 MHz jitter lost lock. Known but neat shot-noise budget, new candidate response.
+- Findings 12–15 provisional. Items 8–11 qualified. Public experimental numbers checked in Hamonic and Connors, entered in knowledge.md. Novelty via check.py only. No independent priority assessment.
+- code/pass4_report.py checks saved records, data/pass4_report.txt. All stages in fourth_modal.py with incremental save and restart.

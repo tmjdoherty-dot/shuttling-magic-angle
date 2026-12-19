@@ -34,3 +34,7 @@ Own, unconfirmed. New candidate within the checked record. Both check.py records
 
 - code/triple_modal.py stages tri0, tri, tri2, tri3 and tri4. Saved data/data_tri*.jsonl, code/summary3.py and diagnose.py. The atQ field evaluates the predicted splitting angle. atZ uses the separately optimized splitting power. Any theta in a record for the odd M channel is meaningless when all its quadratic moments vanish numerically.
 - An ideal two-dimensional, single-valley, spin-independent model was used. The result is a symmetry and tuning prediction for an encoded qubit, without a modeled gate sequence. The absolute strength of coupling to an actual conveyor potential is unknown.
+
+## Qualification, 2026-12-19 (third pass)
+
+- The power ratios here are for the infinite-path stripe term. For 0.3–1.2 µm paths the uncancelled finite-path term dominates and gate-error gains are at most ~2× (findings/8_gate_level_limit.md).

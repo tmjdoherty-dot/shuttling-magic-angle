@@ -26,3 +26,29 @@
 7. The projected fourth moment predicts the angular reversal under quartic confinement
    7.1 Joint tuning suppresses the second and fourth moments
    7.2 Gaussian spectral moments predict residual power fractions in both systems
+
+8. At micron path lengths the stripe cancellation barely improves triple-dot gates
+   8.1 The uncancelled finite-path term dominates below ~100 µm
+   8.2 Re-optimizing the angle for a finite path gains little
+
+9. A third moment null exists robustly. Finite-wavelength node tuning beats moment tuning
+   9.1 The depth of the sixth-moment null is truncation sensitive
+   9.2 Laguerre-node zeros cut residual stripe power after recalibration
+
+10. A sinusoidal gate probe can lock the quiet angle under drift
+   10.1 Tile aliasing offsets are small and subtractable
+   10.2 The lock fails for weak probes and readout noise of ~2 kHz
+
+11. Surface gate arrays synthesize tuned wells, but designs do not survive an unmodeled dielectric
+
+12. Faster endpoints can lower finite-path gate error but ramps and extra rotations limit gains
+   12.1 Positive dwell cannot eliminate all splitting noise
+
+13. Orbital width explains much of the variation in higher-moment cancellation gains
+   13.1 Spectral tuning requires recalibration when disorder length or orbital cutoff changes
+
+14. An independent center strip restores exchange alongside dielectric compensation
+   14.1 Two transverse patterns alone recover low stripe power at elevated exchange
+
+15. A stronger probe relaxes the exchange precision needed for angle tracking
+   15.1 Frequency jitter within a measurement batch can destroy the lock

@@ -35,3 +35,7 @@ Status: own, unconfirmed. Original inverse-square claim narrowed to a finite-ran
 - Every saved quadrupole-angle example has λ > 0. For a = 25, 35 nm the crossover B/λ was estimated at 6.78, 19.4 mm for Gaussian and 0.322, 2.70 mm for OU disorder respectively. Those are model extrapolations. The old 10 µm ratios were reproduced by the two terms to within 0.1% in all four cases.
 - code/diagnose.py crossover() integrates data/data_sweep2.jsonl, taking F negligible above the recorded cutoff and retaining the constant subtraction in the tail. Small numerical differences in the residual can move the crossover substantially.
 - Label corrected to a finite-range observation. check.py returned NOT_TOUCHED for the crossover claim in both records. The asymptotic decomposition follows directly from the window identity.
+
+## Qualification, 2026-12-19 (third pass)
+
+- The power ratios here are for the infinite-path stripe term. For 0.3–1.2 µm paths the uncancelled finite-path term dominates and gate-error gains are at most ~2× (findings/8_gate_level_limit.md).
