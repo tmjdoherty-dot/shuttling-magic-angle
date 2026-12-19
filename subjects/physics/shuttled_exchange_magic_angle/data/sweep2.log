@@ -1,0 +1,37 @@
+✓ Initialized. View run at 
+https://modal.com/apps/[removed]/main/ap-MMfsAHfvcdDwdFkrutXbjZ
+✓ Created objects.
+├── ✓ Uploaded 
+│   ~\Documents\Claude_Workplace\Research_3\data\workspaces\753a6b
+│   7ca1a81236\work\subjects\physics\shuttled_exchange_magic_angle\code\sweep2_
+│   modal.py
+├── ✓ Uploaded PythonPackage:dqd, PythonPackage:sweep, PythonPackage:sweep2
+└── ✓ Created Function task.
+24 tasks (0 already saved)
+epsr300 135.01667708378395 85.13381696315375 {'gauss_10': 85.03, 'gauss_30': 85.08, 'gauss_300': 85.13, 'ou_30': 85.08, 'ou_300': 85.08} 3s
+epsr1e+06 232.70591591118261 89.89368981302391 {'gauss_10': 89.89, 'gauss_30': 89.89, 'gauss_300': 89.89, 'ou_30': 89.89, 'ou_300': 89.89} 2s
+epsr1000 196.70659232056488 86.89142356004227 {'gauss_10': 86.79, 'gauss_30': 86.89, 'gauss_300': 86.89, 'ou_30': 86.84, 'ou_300': 86.84} 2s
+rand3 None None {} 4s
+rand4 None None {} 6s
+rand5 None None {} 6s
+rand0 None None {} 8s
+rand2 None None {} 9s
+rand1 None None {} 9s
+mix0.1 None None {} 11s
+mix0.3 None None {} 12s
+C_a25_thstar 4.397060864238966 73.10477665389756 {} 13s
+mix0.03 None None {} 14s
+C_a35_th0 0.08512940003946312 79.80167185838039 {} 13s
+C_a25_th0 4.397060864231861 73.10477665389905 {} 16s
+C_a25_th60 4.397060864230973 73.10477665389601 {} 16s
+C_a25_th45 4.397060864230973 73.10477665389601 {} 17s
+C_a35_th90 0.0851294000403513 79.80167185823956 {} 16s
+C_a35_th60 0.0851294000403513 79.80167185823956 {} 16s
+C_a35_thstar 0.0851294000403513 79.80167185823956 {} 17s
+C_a25_th85 4.397060864230973 73.10477665389601 {} 18s
+C_a35_th85 0.0851294000403513 79.80167185823956 {} 17s
+C_a35_th45 0.0851294000403513 79.80167185823956 {} 20s
+C_a25_th90 4.397060864230973 73.10477665389601 {} 21s
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/[removed]/main/ap-MMfsAHfvcdDwdFkrutXbjZ
